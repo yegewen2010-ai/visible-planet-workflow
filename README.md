@@ -10,3 +10,10 @@ Each component is represented by a unique planet, while dynamic laser beams illu
 Built around the open Agent Skills specification, this Skill emphasizes portability, data accuracy, privacy protection, and minimal interference with existing applications.
 
 The goal is simple: make invisible software processes visible, understandable, and explorable.
+## 🌌 Preview
+
+![Visible Planet Workflow Preview](images/preview.png)
+
+*Example visualization showing planetary nodes,
+directional laser beams, and workflow event logs
+using test data.*
