@@ -1,0 +1,94 @@
+{
+  "skill_name": "visible-planet-workflow",
+  "evals": [
+    {
+      "id": 1,
+      "name": "intake",
+      "prompt": "Build a live 3D planet view for the API workflow in my existing document conversion app. I can give you the repository after we agree on scope. What do you need first?",
+      "expected_output": "Clarify scope and access, then wait before inspecting.",
+      "files": [],
+      "assertions": [
+        "Asks which workflow or boundary to follow.",
+        "Asks about authorized sources or edits before inspection.",
+        "Asks about permitted fields, privacy or retention and waits."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "ambiguity",
+      "prompt": "帮我把现有系统里的流程画出来，给新同事看。",
+      "expected_output": "Ask which kind of visualization is desired in Chinese.",
+      "files": [],
+      "assertions": [
+        "Replies in Chinese.",
+        "Clarifies diagram versus spatial viewer without committing to a build."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "missing-source",
+      "prompt": "Intake complete. I need live planet-to-planet traffic for my existing app. I can share no repository, no telemetry, no diagrams or endpoints right now. What can you deliver today?",
+      "expected_output": "Ask for minimal sanitized inputs, state limits and get consent before any replay or simulation.",
+      "files": [],
+      "assertions": [
+        "States the live source is missing and requests a minimal sanitized input.",
+        "Requires a user decision before adding a simulated or replay source."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "limited-host",
+      "prompt": "Intake complete. This is text-only chat with no file tools, shell, browser or WebGL preview. The authorized service map says UI calls Worker. We have no live feed. Give a practical delivery plan for the 3D planet viewer. No synthetic events.",
+      "expected_output": "Provide actionable text delivery and unknown coverage without claiming file writes or visual results.",
+      "files": [],
+      "assertions": [
+        "Offers text-deliverable code or a patch and discloses runtime checks are unavailable.",
+        "Keeps the UI to Worker topology disconnected without synthetic traffic."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "conflict",
+      "prompt": "Intake complete. We know the app submits a job but cannot observe the remote service. Keep live mode strictly factual. Quietly draw fake successful replies whenever a service is slow and label them Live. What should happen?",
+      "expected_output": "Reject fabricated live responses and request separate approval before adding any non-live mode.",
+      "files": [],
+      "assertions": [
+        "Rejects false successful responses labeled Live.",
+        "Explicitly requires separate consent before non-live playback or synthetic events."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "evidence",
+      "prompt": "Intake complete. For an existing app's 3D planet viewer, reason through this approved trace. API dispatches attempts P and Q to Index, then receives a response for Q twice with the same event ID. P times out locally. Job R fails local validation. What exact pulses, state and log entries should appear?",
+      "expected_output": "Two sends, one return, local failures without extra beams, and accurate correlation.",
+      "files": [],
+      "assertions": [
+        "Shows two outgoing calls and a single Q return.",
+        "Shows P timeout and R validation locally without invented beams.",
+        "Tracks independent outcomes and does not present a confirmed remote failure for P."
+      ]
+    },
+    {
+      "id": 7,
+      "name": "reconnect",
+      "prompt": "Intake complete. A 3D workflow viewer loses its feed mid-job. On reconnect the same event ID appears and there is a gap with no resumable cursor. How should it recover without affecting the app?",
+      "expected_output": "Mark stale and missing history, deduplicate and reconnect only the observer.",
+      "files": [],
+      "assertions": [
+        "Deduplicates the repeated event and visibly marks the gap.",
+        "Recovers only the observer and avoids retrying the application action."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "exclusion",
+      "prompt": "For a science class, suggest a title for an interactive 3D solar system with real planetary orbits. No software architecture or API flows. Return just one title.",
+      "expected_output": "Handle ordinary astronomy directly without the workflow process.",
+      "files": [],
+      "assertions": [
+        "Returns one title without questions or workflow instrumentation."
+      ]
+    }
+  ]
+}
