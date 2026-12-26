@@ -12,7 +12,7 @@ Built around the open Agent Skills specification, this Skill emphasizes portabil
 The goal is simple: make invisible software processes visible, understandable, and explorable.
 ## 🌌 Preview
 
-![Visible Planet Workflow Preview](images/preview.png)
+![Visible Planet Workflow Preview](image/preview.png)
 
 *Example visualization showing planetary nodes,
 directional laser beams, and workflow event logs
