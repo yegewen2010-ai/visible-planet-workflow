@@ -17,3 +17,5 @@ The goal is simple: make invisible software processes visible, understandable, a
 *Example visualization showing planetary nodes,
 directional laser beams, and workflow event logs
 using test data.*
+
+npx skills add yegewen2010-ai/visible-planet-workflow
