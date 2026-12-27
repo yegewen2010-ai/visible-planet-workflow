@@ -1,3 +1,4 @@
+[![Skills.sh](https://skills.sh/b/yegewen2010-ai/visible-planet-workflow)](https://skills.sh/yegewen2010-ai/visible-planet-workflow)
 # visible-planet-workflow
 An Agent Skill for building interactive 3D planetary workflow visualizations
 # Description:
@@ -18,4 +19,3 @@ The goal is simple: make invisible software processes visible, understandable, a
 directional laser beams, and workflow event logs
 using test data.*
 
-npx skills add yegewen2010-ai/visible-planet-workflow
